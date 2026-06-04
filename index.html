@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags -->
+  <title>She Can Foundation — Empowering Women, Transforming Communities</title>
+  <meta name="description" content="She Can Foundation is a non-profit NGO dedicated to empowering women through education, skill development, healthcare awareness, leadership programs, and community support." />
+  <meta name="keywords" content="women empowerment, NGO, education, skill development, community, She Can Foundation" />
+  <meta name="author" content="She Can Foundation" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="She Can Foundation — Empowering Women" />
+  <meta property="og:description" content="Empowering Women, Transforming Communities. Join our mission today." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♀</text></svg>" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════
+       LOADING SCREEN
+  ═══════════════════════════════════════════════════ -->
+  <div id="loading-screen" role="status" aria-label="Loading She Can Foundation website">
+    <p class="loader-logo">She <span>Can</span> Foundation</p>
+    <p class="loader-tagline">Empowering Women &middot; Transforming Communities</p>
+    <div class="loader-bar">
+      <div class="loader-bar-fill"></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════
+       MOBILE OVERLAY
+  ═══════════════════════════════════════════════════ -->
+  <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════════════════
+       MOBILE NAV DRAWER
+  ═══════════════════════════════════════════════════ -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <a href="#about" class="mobile-nav-link">About</a>
+    <a href="#impact" class="mobile-nav-link">Our Impact</a>
+    <a href="#programs" class="mobile-nav-link">Programs</a>
+    <a href="#testimonials" class="mobile-nav-link">Stories</a>
+    <a href="#cta" class="mobile-nav-link">Volunteer</a>
+    <a href="#footer" class="mobile-nav-link">Contact</a>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════════════ -->
+  <header id="navbar" role="banner">
+    <div class="container">
+      <div class="nav-inner">
+        <!-- Logo -->
+        <a href="#hero" class="nav-logo" aria-label="She Can Foundation - Home">
+          She <span>Can</span> Foundation
+        </a>
+
+        <!-- Desktop Links -->
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#about">About</a>
+          <a href="#impact">Our Impact</a>
+          <a href="#programs">Programs</a>
+          <a href="#testimonials">Stories</a>
+          <a href="#cta">Volunteer</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="nav-actions">
+          <!-- Dark Mode Toggle -->
+          <button id="dark-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <span id="dark-icon">🌙</span>
+          </button>
+
+          <!-- CTA Button (desktop) -->
+          <a href="#cta" class="btn btn-primary" id="nav-donate-btn" style="padding: 10px 24px; font-size: 0.85rem;">
+            Donate Now
+          </a>
+
+          <!-- Hamburger (mobile) -->
+          <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════════════ -->
+  <section id="hero" aria-label="Hero section">
+    <!-- Background Image -->
+    <div class="hero-bg">
+      <img
+        src="hero_women_empowerment.png"
+        alt="Empowered women smiling together in a community setting"
+        loading="eager"
+      />
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <!-- Badge -->
+        <div class="hero-badge">
+          <span class="dot" aria-hidden="true"></span>
+          Non-Profit Organization · Est. 2016
+        </div>
+
+        <!-- Headline -->
+        <h1 class="hero-title">
+          Empowering <em>Women,</em><br/>
+          Transforming<br/>
+          Communities
+        </h1>
+
+        <!-- Tagline -->
+        <p class="hero-tagline">
+          Every woman deserves the opportunity to rise. We provide education, skills,
+          and support to build a future where every woman leads with confidence.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="hero-cta-group">
+          <a href="#cta" class="btn btn-primary" id="hero-join-btn">
+            ✦ Join Our Mission
+          </a>
+          <a href="#about" class="btn btn-outline" id="hero-learn-btn">
+            Learn More
+          </a>
+        </div>
+
+        <!-- Stat Tickers -->
+        <div class="hero-stats" aria-label="Impact statistics">
+          <div class="hero-stat">
+            <span class="hero-stat-num">5000+</span>
+            <span class="hero-stat-label">Women Empowered</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">100+</span>
+            <span class="hero-stat-label">Programs Run</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">15+</span>
+            <span class="hero-stat-label">Cities Reached</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator" aria-hidden="true">Scroll</div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       ABOUT SECTION
+  ═══════════════════════════════════════════════════ -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Image -->
+        <div class="about-image-wrap reveal-left">
+          <img
+            src="community_workshop.png"
+            alt="Women participating in a community learning workshop"
+            loading="lazy"
+          />
+          <!-- Floating badge -->
+          <div class="about-badge-float" aria-hidden="true">
+            <div class="badge-icon">🏆</div>
+            <div>
+              <strong style="font-size: 1.3rem; display:block;">10 Years</strong>
+              <span style="font-size: 0.8rem; font-weight: 400; color: #757575;">of Community Impact</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="about-content reveal-right">
+          <p class="section-label">Who We Are</p>
+          <h2 class="section-title" id="about-title">
+            About She Can<br/>Foundation
+          </h2>
+          <p class="about-text">
+            She Can Foundation was born from a simple belief: <strong>every woman has untapped potential</strong>
+            that, when unlocked, can transform not just her life, but entire communities.
+            Founded in 2016, we've been at the forefront of women's empowerment across rural
+            and urban India, creating pathways through education, skill-building, and community solidarity.
+          </p>
+          <p class="about-text">
+            Our programs are designed with empathy, grounded in research, and driven by real impact.
+            From vocational training workshops to leadership academies, we meet women where they are
+            and walk alongside them toward a future they design for themselves.
+          </p>
+
+          <!-- Feature Grid -->
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="about-feature-icon" aria-hidden="true">📚</div>
+              <div>
+                <h4>Education First</h4>
+                <p>Scholarships & literacy programs for all ages</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon" aria-hidden="true">🌿</div>
+              <div>
+                <h4>Health & Wellness</h4>
+                <p>Healthcare awareness & mental well-being</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon" aria-hidden="true">💼</div>
+              <div>
+                <h4>Skill Development</h4>
+                <p>Vocational training & entrepreneurship</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon" aria-hidden="true">👑</div>
+              <div>
+                <h4>Leadership Academy</h4>
+                <p>Grooming the next generation of leaders</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#programs" class="btn btn-primary" id="about-programs-btn" style="width: fit-content; margin-top: 8px;">
+            Explore Our Programs →
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       IMPACT HIGHLIGHT SECTION
+  ═══════════════════════════════════════════════════ -->
+  <section id="impact" aria-labelledby="impact-title">
+    <div class="container">
+      <!-- Header -->
+      <div class="impact-header reveal">
+        <p class="section-label">Our Numbers</p>
+        <h2 class="section-title" id="impact-title">The Impact We've Created</h2>
+        <p class="section-subtitle">
+          Every number represents a life changed, a dream realized, and a community uplifted.
+        </p>
+      </div>
+
+      <!-- Cards -->
+      <div class="impact-cards">
+        <!-- Card 1 -->
+        <div class="impact-card reveal">
+          <div class="impact-icon" aria-hidden="true">👩</div>
+          <div class="impact-number" data-count="5000" data-suffix="+">0</div>
+          <p class="impact-label">Women Supported</p>
+          <p class="impact-desc">Directly supported through our education and empowerment programs across India.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="impact-card reveal">
+          <div class="impact-icon" aria-hidden="true">🌍</div>
+          <div class="impact-number" data-count="100" data-suffix="+">0</div>
+          <p class="impact-label">Community Programs</p>
+          <p class="impact-desc">Holistic programs spanning health, skills, legal rights, and leadership development.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="impact-card reveal">
+          <div class="impact-icon" aria-hidden="true">🎓</div>
+          <div class="impact-number" data-count="50" data-suffix="+">0</div>
+          <p class="impact-label">Educational Workshops</p>
+          <p class="impact-desc">Interactive workshops conducted in partnership with schools, colleges, and NGOs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       IMAGE FEATURE SECTION
+  ═══════════════════════════════════════════════════ -->
+  <section id="gallery" aria-labelledby="gallery-title">
+    <div class="container">
+      <div class="gallery-inner">
+
+        <!-- Content -->
+        <div class="gallery-content reveal-left">
+          <p class="section-label">Our Vision</p>
+          <h2 class="section-title" id="gallery-title">
+            Education Is The Most<br/>
+            Powerful Tool
+          </h2>
+          <p class="section-subtitle">
+            We believe that when a woman is educated, an entire generation is uplifted.
+            Our educational initiatives bring quality learning to communities that need
+            it most, removing barriers and building bridges to opportunity.
+          </p>
+
+          <blockquote class="quote-block">
+            "Educating a woman is educating a nation. We don't just teach skills —
+            we ignite futures."
+          </blockquote>
+
+          <div class="gallery-tags" aria-label="Focus areas">
+            <span class="tag">📖 Digital Literacy</span>
+            <span class="tag">🎨 Creative Arts</span>
+            <span class="tag">💻 Tech Skills</span>
+            <span class="tag">🧑‍🤝‍🧑 Community Circles</span>
+            <span class="tag">⚖️ Legal Awareness</span>
+          </div>
+
+          <a href="#cta" class="btn btn-primary" id="gallery-cta-btn" style="width: fit-content; margin-top: 24px;">
+            Support a Child's Education
+          </a>
+        </div>
+
+        <!-- Image -->
+        <div class="gallery-image-wrap reveal-right">
+          <img
+            src="hero_women_empowerment.png"
+            alt="Women engaged in leadership and education programs"
+            loading="lazy"
+          />
+          <div class="gallery-image-overlay" aria-hidden="true">
+            <p>🌟 Changing Lives Through Education &amp; Leadership</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       PROGRAMS SECTION
+  ═══════════════════════════════════════════════════ -->
+  <section id="programs" aria-labelledby="programs-title">
+    <div class="container">
+      <div class="programs-header reveal">
+        <p class="section-label">What We Do</p>
+        <h2 class="section-title" id="programs-title">Our Programs &amp; Initiatives</h2>
+        <p class="section-subtitle">
+          Six pillars of empowerment, each designed to address a critical dimension of
+          women's growth and community development.
+        </p>
+      </div>
+
+      <div class="programs-grid">
+
+        <!-- Program 1 -->
+        <article class="program-card reveal" aria-label="Education Support program">
+          <div class="program-icon" aria-hidden="true">📚</div>
+          <h3>Education Support</h3>
+          <p>
+            Scholarships, free coaching, and e-learning access for girls from underprivileged
+            backgrounds. From primary school to higher education, we remove every barrier.
+          </p>
+          <a href="#cta" class="program-link" aria-label="Learn more about Education Support">Learn More →</a>
+        </article>
+
+        <!-- Program 2 -->
+        <article class="program-card reveal" aria-label="Skill Development program">
+          <div class="program-icon" aria-hidden="true">🛠️</div>
+          <h3>Skill Development</h3>
+          <p>
+            Vocational training in tailoring, beauty, tech, and entrepreneurship. We equip
+            women with marketable skills to achieve financial independence.
+          </p>
+          <a href="#cta" class="program-link" aria-label="Learn more about Skill Development">Learn More →</a>
+        </article>
+
+        <!-- Program 3 -->
+        <article class="program-card reveal" aria-label="Healthcare Awareness program">
+          <div class="program-icon" aria-hidden="true">🌿</div>
+          <h3>Healthcare Awareness</h3>
+          <p>
+            Health camps, mental wellness sessions, and reproductive health awareness drives
+            reaching thousands of women in rural communities every year.
+          </p>
+          <a href="#cta" class="program-link" aria-label="Learn more about Healthcare Awareness">Learn More →</a>
+        </article>
+
+        <!-- Program 4 -->
+        <article class="program-card reveal" aria-label="Leadership Program">
+          <div class="program-icon" aria-hidden="true">👑</div>
+          <h3>Leadership Programs</h3>
+          <p>
+            Our flagship leadership academy develops confident, articulate women who are
+            ready to step into roles of influence in their workplaces and communities.
+          </p>
+          <a href="#cta" class="program-link" aria-label="Learn more about Leadership Programs">Learn More →</a>
+        </article>
+
+        <!-- Program 5 -->
+        <article class="program-card reveal" aria-label="Community Support program">
+          <div class="program-icon" aria-hidden="true">🤝</div>
+          <h3>Community Support</h3>
+          <p>
+            Building self-help groups and women's circles that provide peer support, shared
+            resources, and collective advocacy for rights and dignity.
+          </p>
+          <a href="#cta" class="program-link" aria-label="Learn more about Community Support">Learn More →</a>
+        </article>
+
+        <!-- Program 6 -->
+        <article class="program-card reveal" aria-label="Digital Empowerment program">
+          <div class="program-icon" aria-hidden="true">💻</div>
+          <h3>Digital Empowerment</h3>
+          <p>
+            Free digital literacy workshops teaching smartphones, internet safety, online
+            banking, and social media so women can thrive in the digital age.
+          </p>
+          <a href="#cta" class="program-link" aria-label="Learn more about Digital Empowerment">Learn More →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       CALL-TO-ACTION SECTION
+  ═══════════════════════════════════════════════════ -->
+  <section id="cta" aria-labelledby="cta-title">
+    <div class="container">
+      <!-- Decorative blobs -->
+      <div class="cta-blob cta-blob-1" aria-hidden="true"></div>
+      <div class="cta-blob cta-blob-2" aria-hidden="true"></div>
+
+      <div class="cta-inner reveal">
+        <div class="cta-text">
+          <h2 id="cta-title">
+            Together We Can Create<br/>
+            Opportunities For Every Woman.
+          </h2>
+          <p>
+            Whether you donate, volunteer, or simply spread the word — every act of
+            support helps us reach one more woman and transform one more life.
+            Your compassion is our greatest resource.
+          </p>
+        </div>
+        <button class="btn btn-cta" id="volunteer-btn" aria-label="Become a volunteer with She Can Foundation">
+          🌸 Become a Volunteer
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       TESTIMONIALS SECTION
+  ═══════════════════════════════════════════════════ -->
+  <section id="testimonials" aria-labelledby="testimonials-title">
+    <div class="container">
+      <div class="testimonials-header reveal">
+        <p class="section-label">Real Stories</p>
+        <h2 class="section-title" id="testimonials-title">Voices of Change</h2>
+        <p class="section-subtitle">
+          The most powerful evidence of our impact comes from the women who lived it.
+          These are their stories.
+        </p>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <!-- Testimonial 1 -->
+        <article class="testimonial-card reveal" aria-label="Testimonial from Priya Sharma">
+          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+          <p class="testimonial-text">
+            "She Can Foundation gave me more than skills — it gave me confidence.
+            I went from a school dropout to running my own tailoring business that
+            supports my entire family. I never thought this was possible."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">P</div>
+            <div class="author-info">
+              <strong>Priya Sharma</strong>
+              <span>Entrepreneur, Jaipur — Skill Development Program</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Testimonial 2 -->
+        <article class="testimonial-card reveal" aria-label="Testimonial from Kavitha Rao">
+          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+          <p class="testimonial-text">
+            "The leadership program helped me find my voice. I'm now a ward councillor
+            advocating for women's rights in my district. She Can Foundation believed
+            in me before I believed in myself."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">K</div>
+            <div class="author-info">
+              <strong>Kavitha Rao</strong>
+              <span>Community Leader, Bangalore — Leadership Academy</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Testimonial 3 -->
+        <article class="testimonial-card reveal" aria-label="Testimonial from Meera Patel">
+          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+          <p class="testimonial-text">
+            "With a scholarship from She Can Foundation, I completed my engineering
+            degree — the first girl in my village to do so. Today I work at a tech
+            firm and mentor other girls. This is the ripple effect."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">M</div>
+            <div class="author-info">
+              <strong>Meera Patel</strong>
+              <span>Software Engineer, Mumbai — Education Support</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════════ -->
+  <footer id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <p class="footer-logo">She <span>Can</span> Foundation</p>
+          <p>Empowering Women Through Education &amp; Opportunity. Every woman has the
+          power to change the world — we help her find it.</p>
+          <!-- Social Media Icons -->
+          <div class="footer-socials" aria-label="Social media links">
+            <a href="https://facebook.com" class="social-btn" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </a>
+            <a href="https://twitter.com" class="social-btn" aria-label="Twitter/X" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
+            <a href="https://instagram.com" class="social-btn" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+              </svg>
+            </a>
+            <a href="https://linkedin.com" class="social-btn" aria-label="LinkedIn" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+            </a>
+            <a href="https://youtube.com" class="social-btn" aria-label="YouTube" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#impact">Our Impact</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#testimonials">Success Stories</a></li>
+            <li><a href="#cta">Volunteer</a></li>
+          </ul>
+        </div>
+
+        <!-- Programs -->
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="#programs">Education Support</a></li>
+            <li><a href="#programs">Skill Development</a></li>
+            <li><a href="#programs">Healthcare Awareness</a></li>
+            <li><a href="#programs">Leadership Academy</a></li>
+            <li><a href="#programs">Digital Empowerment</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item">
+            <span class="contact-icon" aria-hidden="true">📧</span>
+            <span>hello@shecanfoundation.org</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="contact-icon" aria-hidden="true">📞</span>
+            <span>+91 98765 43210</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="contact-icon" aria-hidden="true">📍</span>
+            <span>New Delhi, India</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="contact-icon" aria-hidden="true">🕐</span>
+            <span>Mon–Sat, 9am – 6pm</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <p>
+          © 2026 She Can Foundation · All Rights Reserved ·
+          <strong style="color: rgba(255,255,255,0.65);">Empowering Women Through Education &amp; Opportunity</strong>
+        </p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Annual Report</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button id="scroll-top" aria-label="Scroll back to top">↑</button>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
