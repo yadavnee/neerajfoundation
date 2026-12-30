@@ -55,18 +55,26 @@
 
 /* ─── Dark Mode Variables ─── */
 [data-theme="dark"] {
-  --white: #1a0a12;
-  --off-white: #2d1522;
-  --gray-50: #3d1f2e;
-  --gray-100: #4d2a3e;
-  --gray-200: #5d3550;
-  --gray-400: #8d6070;
-  --gray-600: #c9a0b0;
-  --gray-800: #f0d0db;
-  --dark: #ffffff;
-  --dark-surface: #0d0509;
-  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.4);
-  --accent-soft: #3d1522;
+  --primary: #01B8AA;
+  --primary-light: #38BDF8;
+  --primary-dark: #0D141C;
+  --secondary: #F2C811;
+  --accent: #F2C811;
+  --accent-soft: #1B2430;
+  --white: #111217;
+  --off-white: #16181F;
+  --gray-50: #1B1D24;
+  --gray-100: #222530;
+  --gray-200: #2C303C;
+  --gray-400: #6B7280;
+  --gray-600: #9CA3AF;
+  --gray-800: #E5E7EB;
+  --dark: #F9FAFB;
+  --dark-surface: #0B0D12;
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 28px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.55);
+  --shadow-card: 0 6px 24px rgba(0, 0, 0, 0.45);
 }
 
 /* ─── Reset & Base ─── */
@@ -1530,4 +1538,103 @@ section {
   .about-features { grid-template-columns: 1fr; }
   .hero-stats { gap: 24px; }
   .hero-cta-group { flex-direction: column; align-items: flex-start; }
+}
+
+
+/* ─── Power BI Dark Executive Overrides ─── */
+[data-theme="dark"] #loading-screen {
+  background: linear-gradient(135deg, #0B0D12 0%, #111217 55%, #16181F 100%);
+}
+[data-theme="dark"] .loader-logo span,
+[data-theme="dark"] .nav-logo span,
+[data-theme="dark"] #navbar.scrolled .nav-logo span,
+[data-theme="dark"] .hero-title em,
+[data-theme="dark"] .footer-brand .footer-logo span {
+  color: #F2C811;
+}
+[data-theme="dark"] #navbar.scrolled {
+  background: rgba(17, 18, 23, 0.94);
+  border-bottom: 1px solid #2C303C;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
+}
+[data-theme="dark"] #navbar.scrolled .nav-logo,
+[data-theme="dark"] #navbar.scrolled .hamburger span {
+  color: #F9FAFB;
+}
+[data-theme="dark"] #navbar.scrolled .hamburger span {
+  background: #F9FAFB;
+}
+[data-theme="dark"] .nav-links a::after {
+  background: #F2C811;
+}
+[data-theme="dark"] .hero-bg::after {
+  background: linear-gradient(135deg, rgba(17, 18, 23, 0.92) 0%, rgba(22, 24, 31, 0.84) 55%, rgba(1, 184, 170, 0.28) 100%);
+}
+[data-theme="dark"] .hero-badge .dot {
+  background: #01B8AA;
+}
+[data-theme="dark"] #impact {
+  background: linear-gradient(135deg, #111217 0%, #16181F 60%, #1B2430 100%);
+  border-top: 1.5px solid #2C303C;
+  border-bottom: 1.5px solid #2C303C;
+}
+[data-theme="dark"] .impact-card {
+  background: #1B1D24;
+  border: 1.5px solid #2C303C;
+}
+[data-theme="dark"] .impact-card:hover {
+  background: #222530;
+  border-color: #01B8AA;
+}
+[data-theme="dark"] .impact-number {
+  background: linear-gradient(135deg, #F2C811 0%, #01B8AA 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+[data-theme="dark"] .gallery-image-overlay {
+  background: linear-gradient(to top, rgba(17, 18, 23, 0.86) 0%, transparent 55%);
+}
+[data-theme="dark"] .tag {
+  background: #1B2430;
+  color: #38BDF8;
+  border-color: #2C303C;
+}
+[data-theme="dark"] .program-card {
+  background: #1B1D24;
+  border: 1.5px solid #2C303C;
+}
+[data-theme="dark"] .program-icon {
+  background: #222530;
+  border: 1px solid #2C303C;
+}
+[data-theme="dark"] .cta-inner {
+  background: linear-gradient(135deg, #16181F 0%, #1B2430 100%);
+  border: 1.5px solid #2C303C;
+}
+[data-theme="dark"] .btn-cta {
+  background: #F2C811;
+  color: #111217;
+}
+[data-theme="dark"] .btn-cta:hover {
+  background: #FDE047;
+}
+[data-theme="dark"] .btn-primary {
+  color: #111217;
+  font-weight: 700;
+  box-shadow: 0 8px 26px rgba(1, 184, 170, 0.32);
+}
+[data-theme="dark"] .testimonial-card {
+  background: #1B1D24;
+  border: 1.5px solid #2C303C;
+}
+[data-theme="dark"] .testimonial-stars {
+  color: #F2C811;
+}
+[data-theme="dark"] #footer {
+  background: #0B0D12;
+  border-top: 1.5px solid #2C303C;
+}
+[data-theme="dark"] .footer-bottom-links a:hover {
+  color: #F2C811;
 }

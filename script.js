@@ -106,11 +106,9 @@ const darkIcon   = document.getElementById('dark-icon');
 const html       = document.documentElement;
 
 // Load saved preference from localStorage
-const savedTheme = localStorage.getItem('scf-theme');
-if (savedTheme) {
-  html.setAttribute('data-theme', savedTheme);
-  darkIcon.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
-}
+const savedTheme = localStorage.getItem('scf-theme') || 'dark';
+html.setAttribute('data-theme', savedTheme);
+darkIcon.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
 
 /**
  * Toggle between light and dark theme.
@@ -426,7 +424,7 @@ const heroImg = document.querySelector('.hero-bg img');
 if (heroImg) {
   heroImg.addEventListener('error', () => {
     heroImg.parentElement.style.background =
-      'linear-gradient(135deg, #880e4f 0%, #c2185b 50%, #e91e8c 100%)';
+      'linear-gradient(135deg, #111217 0%, #16181F 55%, #1B1D24 100%)';
   });
 }
 
@@ -479,6 +477,6 @@ window.addEventListener('scroll', throttleRAF(handleParallax),             { pas
 ═══════════════════════════════════════════════════ */
 console.log(
   '%c♀ She Can Foundation %c\nEmpowering Women, Transforming Communities',
-  'color:#c2185b; font-size:1.4rem; font-weight:bold;',
+  'color:#01B8AA; font-size:1.4rem; font-weight:bold;',
   'color:#757575; font-size:0.85rem;'
 );
